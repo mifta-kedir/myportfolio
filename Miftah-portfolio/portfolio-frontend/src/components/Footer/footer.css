@@ -1,0 +1,21 @@
+ /* 15. Footer Section   */
+
+footer {
+  background: #151515;
+}
+footer .footer-content {
+  padding: 28px 0;
+}
+footer h4 {
+  color: var(--clr-white);
+}
+footer h4 span {
+  color: var(--clr-orange);
+}
+footer p {
+  color: rgba(255, 255, 255, 0.7);
+}
+footer a {
+  color: var(--clr-white);
+  cursor: pointer;
+}
