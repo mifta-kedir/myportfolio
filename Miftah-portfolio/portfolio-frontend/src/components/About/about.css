@@ -1,0 +1,97 @@
+/* 06. About Section */
+
+.about .about-info {
+  margin: 40px 0;
+  text-align: justify;
+  line-height: 1.6;
+  color: var(--clr-heading);
+}
+
+.about .about-info .txt-orange {
+  color: var(--clr-orange) !important;
+  font-weight: 700;
+  display: inline;
+}
+
+.about .year-exp {
+  position: relative;
+  display: inline-block;
+  padding: 40px;
+}
+
+/* The Arrow SVG */
+.about .year-exp::before {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: -20px;
+  width: 80px;
+  height: 80px;
+  background-image: var(--arrow-url);
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+/* The Black Shape Decorative SVG */
+.about .year-exp::after {
+  position: absolute;
+  content: "";
+  right: -10px;
+  bottom: 0;
+  width: 120px;
+  height: 120px;
+  background-image: var(--shape-url);
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: -1;
+  opacity: 0.1; /* Subtle decoration */
+}
+
+.about .year-exp span {
+  font-family: var(--ff-syne);
+  font-size: clamp(100px, 15vw, 180px);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--clr-black);
+  display: block;
+}
+
+.about .year-exp h4 {
+  margin-top: 10px;
+  font-size: 28px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.about-img-wrapper {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.profile-img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 20px;
+  filter: grayscale(20%);
+  transition: 0.5s;
+}
+
+.profile-img:hover {
+  filter: grayscale(0%);
+  transform: scale(1.02);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .about .year-exp span {
+    font-size: 100px;
+  }
+  .about-info {
+    text-align: left;
+  }
+  .row {
+    flex-direction: column-reverse; /* Put image on top for mobile if preferred */
+  }
+}

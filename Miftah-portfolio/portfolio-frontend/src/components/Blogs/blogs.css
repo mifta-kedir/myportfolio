@@ -1,0 +1,62 @@
+ /* 13. Blogs Section   */
+
+.blogs .section-title {
+  position: relative;
+}
+.blogs .section-title span {
+  width: 242px;
+}
+.blogs .section-title::after {
+  content: url(../images/shape-black.svg);
+  position: absolute;
+  top: 0;
+  right: -63px;
+  transform: scaleX(-1) rotate(180deg);
+}
+.blogs .blog-item {
+  min-height: 165px;
+  border-bottom: 1px solid rgba(15, 15, 15, 0.1);
+  padding: 40px 0;
+}
+.blogs .blog-item.is-active .blog-title {
+  -webkit-text-decoration-line: underline;
+  text-decoration-line: underline;
+}
+.blogs .blog-item .date {
+  text-align: center;
+  border: 1px solid rgba(15, 15, 15, 0.1);
+  width: 130px;
+  right: 0;
+  position: absolute;
+}
+.blogs .blog-item .date h6 {
+  font-family: var(--ff-syne);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 26px;
+}
+.blogs .blog-panel {
+  display: none;
+}
+.blogs .blog-item figure {
+  margin-top: 40px;
+  position: relative;
+}
+.blogs .blog-item .btn-wrapper {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+}
+.blogs .blog-item .btn-wrapper .bttn-round {
+  height: 100px;
+  width: 100px;
+  line-height: 100px;
+}
+
+.blogs .view-all-btn-wrapper {
+  text-align: center;
+  margin-top: 50px;
+}

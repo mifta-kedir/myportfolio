@@ -1,0 +1,303 @@
+  /* 04. Hero Section  */
+
+/* .hero {
+  height: 850px;
+  padding-top: 80px;
+  position: relative;
+  overflow: hidden;
+}
+.hero h1 {
+  margin-top: 24px;
+  margin-left: -5px;
+}
+.hero .intro-info {
+  margin: 30px 0 42px;
+  color: var(--clr-gray);
+}
+.hero .btn-wrapper button {
+  margin-right: 15px;
+}
+.hero .btn-wrapper button:last-child {
+  margin-right: 0px;
+}
+.hero .lg-arrow {
+  margin: 0 15px;
+}
+.hero .social-media li {
+  margin-right: 15px;
+  display: inline-flex;
+}
+.hero .social-media li:last-child {
+  margin-right: 0px;
+}
+.hero .social-media li a {
+  font-size: 22px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--clr-light-gray);
+  color: var(--clr-black);
+  line-height: 60px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.hero .social-media li a:hover {
+  background: var(--clr-black);
+  color: var(--clr-white);
+}
+.hero .profession {
+  font-family: var(--ff-syne);
+  font-size: 102px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 108%;
+  color: var(--clr-white);
+  text-shadow:
+    1px 1px 1px rgba(0, 0, 0, 0.2),
+    -1px 1px 1px rgba(0, 0, 0, 0.2),
+    -1px -1px 0 rgba(0, 0, 0, 0.2),
+    1px -1px 0 rgba(0, 0, 0, 0.2);
+  position: absolute;
+  left: 33.7%;
+  position: relative;
+}
+.hero .profession::before {
+  position: relative;
+  content: "UI UX DESIGNER";
+  top: 177px;
+  transform: scale(1, -1);
+  -webkit-backface-visibility: visible;
+  backface-visibility: visible;
+  opacity: 0.5;
+  z-index: -1;
+  display: block;
+}
+.hero .profession::after {
+  position: relative;
+  content: "";
+  display: block;
+  top: -10px;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.5) 0%,
+    rgba(255, 255, 255, 1) 100%
+  );
+  z-index: 2;
+}
+.hero .bg-line {
+  width: 1514px;
+  height: 1px;
+  transform: rotate(147deg);
+  background: rgba(15, 14, 14, 0.1);
+  position: absolute;
+  left: -420px;
+  top: 265px;
+  z-index: -1;
+}
+.hero .bg-line::after {
+  content: "";
+  height: 74px;
+  width: 74px;
+  border-radius: 50%;
+  border: 2px solid var(--clr-light-gray);
+  background-color: var(--clr-white);
+  z-index: 2;
+  position: absolute;
+  left: 50%;
+  margin-top: -37px;
+}
+
+/* rotate 360 degree */
+/* @-webkit-keyframes rotate360 {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@keyframes rotate360 {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.hero .contact-rotate-wrapper {
+  position: absolute;
+  right: -50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero .contact-me-rotate {
+  position: relative;
+  -webkit-animation: rotate360 10s linear infinite;
+  animation: rotate360 10s linear infinite;
+  z-index: 1;
+}
+.hero .contact-me-arrow {
+  position: absolute;
+  z-index: 2;
+  cursor: pointer;
+}
+.hero .profile-pic-wrapper {
+  position: absolute;
+  left: -300px;
+}
+.hero .profile-bg {
+  position: relative;
+  z-index: 5;
+  margin-top: 24%;
+}
+.hero .profile-pic {
+  position: absolute;
+  z-index: 55;
+  top: 29%;
+  left: 24%;
+} */
+
+
+
+/* 04. Hero Section */
+.hero {
+  min-height: 850px;
+  /* padding-top: 120px; */
+  position: relative;
+  overflow: hidden;
+  background-color: var(--clr-white);
+}
+
+.hero h1 {
+  margin-top: 5px;
+  z-index: 10;
+  position: relative;
+}
+
+.hero .intro-info {
+  margin: 10px 0 20px;
+  max-width: 550px;
+  line-height: 1.8;
+text-align:justify ;
+}
+
+/* Social Media Icons */
+.hero .social-media li a {
+  font-size: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--clr-light-gray);
+  color: var(--clr-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.hero .social-media li a:hover {
+  background: var(--clr-black);
+  color: var(--clr-white);
+  transform: translateY(-3px);
+}
+
+/* Giant Background Text */
+.profession-bg-text {
+  font-family: var(--ff-syne);
+  font-size: clamp(50px, 8vw, 102px);
+  font-weight: 800;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(0,0,0,0.1);
+  position: absolute;
+  bottom: 10%;
+  right: 5%;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Rotating Contact Button */
+.hero .contact-rotate-wrapper {
+  position: absolute;
+  top: 15%;
+  right: 5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+}
+
+.contact-me-rotate {
+  animation: rotate360 12s linear infinite;
+  width: 120px;
+}
+
+@keyframes rotate360 {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.contact-me-arrow {
+  position: absolute;
+  transition: 0.3s;
+}
+
+.contact-me-arrow:hover {
+  transform: scale(1.2);
+}
+
+/* Profile Picture Layout */
+.profile-pic-wrapper {
+  position: absolute;
+  left: -10%;
+  top: 10%;
+  width: 45%;
+  z-index: 2;
+}
+
+.profile-bg {
+  width: 100%;
+  opacity: 0.8;
+}
+
+.profile-pic {
+  position: absolute;
+  top: 15%;
+  left: 15%;
+  width: 80%;
+  filter: grayscale(20%);
+}
+
+/* Background Decorative Line */
+.hero .bg-line {
+  width: 150%;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.05);
+  position: absolute;
+  top: 40%;
+  left: -25%;
+  transform: rotate(-15deg);
+  z-index: 0;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 991px) {
+  .hero {
+    min-height: auto;
+    padding-bottom: 80px;
+    text-align: center;
+  }
+  .hero h1 { font-size: 50px; }
+  .hero .d-flex { justify-content: center; }
+  .hero .contact-rotate-wrapper {
+    position: relative;
+    right: 0;
+    margin-bottom: 30px;
+  }
+}

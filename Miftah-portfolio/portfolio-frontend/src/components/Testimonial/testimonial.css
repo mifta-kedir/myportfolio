@@ -1,0 +1,110 @@
+.testimonial {
+  position: relative;
+  padding: 100px 0;
+  overflow: hidden;
+  background: var(--clr-white);
+}
+
+/* 1. Fix Background Title overlap */
+.testimonial-bg-title {
+  position: absolute;
+  top: 20px; /* Moves it to the very top */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
+  font-family: var(--ff-syne);
+  font-size: clamp(50px, 15vw, 120px);
+  font-weight: 800;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(0, 0, 0, 0.05);
+  text-transform: uppercase;
+  z-index: 1; /* Keep it visible but behind content if needed */
+  pointer-events: none;
+}
+
+/* 2. Push grid down so it doesn't cover the title */
+.testimonial-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center the whole group */
+  gap: 60px;
+  padding-top: 120px; /* Crucial: Creates space for the BG title */
+  position: relative;
+  z-index: 2;
+}
+
+.testimonial-content {
+  flex: 1.2; /* Give text a bit more weight */
+  max-width: 600px;
+}
+
+.testimonial-content .quote {
+  font-family: var(--ff-syne);
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-weight: 500;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: var(--clr-black);
+  text-align: justify; /* Better for long testimonials */
+}
+
+/* 3. Center the image in its column */
+.testimonial-image-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center; /* Move image to the middle of its area */
+  align-items: center;
+}
+
+.testimonial-img {
+  width: 100%;
+  max-width: 350px; /* Adjusted size */
+  height: auto;
+  aspect-ratio: 1 / 1.2;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 15px 15px 0px var(--clr-light-gray);
+  background-color: #ddd; /* Placeholder color */
+}
+
+.testimonial-btns {
+  display: flex;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+/* Navigation Styles */
+.nav-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid rgba(0,0,0,0.1);
+  background: var(--clr-black);
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.nav-btn:hover {
+  background: var(--clr-orange);
+  transform: scale(1.1);
+}
+
+/* Responsive Fix */
+@media (max-width: 991px) {
+  .testimonial-grid {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 80px;
+  }
+  .testimonial-image-wrapper {
+    margin-bottom: 30px;
+  }
+  .testimonial-btns {
+    justify-content: center;
+  }
+}

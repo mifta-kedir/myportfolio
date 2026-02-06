@@ -1,0 +1,92 @@
+.portfolio {
+  position: relative;
+  padding: 1rem 0;
+  overflow: hidden;
+}
+.textLight {
+  color: rgba(255, 255, 255, 0.5);
+}
+.borderPrimary {
+  border-color: #20c997 !important;
+  width: 80px;
+  height: 3px;
+  border-radius: 2px;
+  display: block;
+  margin: 0.5rem auto 0;
+}
+.portfolioBox {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.portfolioImg img {
+  transition: transform 0.3s ease;
+  width: 100%;
+}
+.portfolioBox:hover img {
+  transform: scale(1.1);
+}
+.portfolioOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s ease;
+}
+
+.portfolioBox:hover .portfolioOverlay {
+  opacity: 1;
+}
+
+.portfolioOverlayDetails {
+  text-align: center;
+}
+
+.portfolioOverlayDetails h5 {
+  margin-bottom: 0.3rem;
+}
+
+.portfolioOverlayDetails span {
+  font-size: 0.9rem;
+}
+
+.headingWrapper {
+  position: relative;
+  display: flex;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.headingBackground {
+  font-size: 6rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #dee3e4;
+  opacity: 0.4;
+  line-height: 1;
+}
+/* Add to your styles.module.css */
+.githubLink {
+  color: white;
+  background: rgba(0, 0, 0, 0.7);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: all 0.3s ease;
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+.githubLink:hover {
+  background: rgba(0, 0, 0, 0.9);
+  transform: scale(1.1);
+  color: white;
+}
