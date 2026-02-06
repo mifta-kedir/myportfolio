@@ -6,8 +6,6 @@ import Services from "../Services/Services.jsx";
 import Projects from "../Projects/Projects.jsx";
 import Contact from "../Contact/Contact.jsx";
 import Testimonial from "../Testimonial/Testimonial.jsx";
-import Blogs from "../Blogs/Blogs.jsx";
-import Pricing from "../Pricing/Pricing.jsx";
 import Skills from "../Skills/Skills.jsx";
 
 export default function AppRouter() {
@@ -24,9 +22,7 @@ export default function AppRouter() {
         <Route path="services" element={<Services />} />
         <Route path="projects" element={<Projects />} />
         <Route path="contact" element={<Contact />} />
-        <Route path="pricing" element={<Pricing />} />
         <Route path="testimonial" element={<Testimonial />} />
-        <Route path="blog" element={<Blogs />} />
       </Route>
     </Routes>
   );
